@@ -1,0 +1,10 @@
+Experiment,Model,Accuracy delta (pp),Precision delta (pp),Recall delta (pp),F1-score delta (pp),ROC-AUC delta (pp),Confusion counts match
+A,Dummy Baseline,0.0,0.0,0.0,0.0,0.0,True
+A,Random Forest,0.0,0.0,0.0,0.0,0.0,True
+A,Neural Network,-1.2658227848101333,-2.0000000000000018,0.0,-0.9411764705882342,-0.07256894049346707,False
+B,Dummy Baseline,0.0,0.0,0.0,0.0,0.0,True
+B,Random Forest,0.0,0.0,0.0,0.0,0.0,True
+B,Neural Network,0.0,0.0,0.0,0.0,0.0,True
+C,Dummy Baseline,0.0,0.0,0.0,0.0,0.0,True
+C,Random Forest,0.0,0.0,0.0,0.0,0.0,True
+C,Neural Network,0.0,0.0,0.0,0.0,0.0,True

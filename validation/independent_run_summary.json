@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "code_cells_executed": 35,
+  "elapsed_seconds": 382.4,
+  "source": "UCI original student-mat.csv",
+  "source_sha256": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80",
+  "environment": {
+    "python": "3.12.16",
+    "libraries": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "seaborn": "0.13.2",
+      "ipython": "9.19.1"
+    },
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "same_partition": true,
+  "matching_all_five_metrics_rows": 8,
+  "total_rows": 9,
+  "maximum_absolute_F1_difference_percentage_points": 0.9411764705882342,
+  "rf_c_accuracy": 0.9113924050632911,
+  "rf_c_F1": 0.8679245283018868,
+  "original_results_preserved": true,
+  "original_grid_candidates": 207,
+  "independent_grid_candidates": 207,
+  "independent_zip_integrity": "PASS"
+}

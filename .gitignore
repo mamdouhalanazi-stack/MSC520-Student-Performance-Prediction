@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+data/*.csv
+data/*.zip
+generated_outputs/
+notebooks/msc520_local_executed.ipynb

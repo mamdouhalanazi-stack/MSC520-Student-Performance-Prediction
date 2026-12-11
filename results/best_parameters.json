@@ -1,0 +1,207 @@
+{
+    "A - Random Forest": {
+        "grid_search_best_parameters": {
+            "classifier__class_weight": "balanced",
+            "classifier__max_depth": 10,
+            "classifier__min_samples_leaf": 4,
+            "classifier__n_estimators": 100
+        },
+        "grid_search_best_cv_f1": 0.44411115355233005,
+        "final_classifier_parameters": {
+            "bootstrap": true,
+            "ccp_alpha": 0.0,
+            "class_weight": "balanced",
+            "criterion": "gini",
+            "max_depth": 10,
+            "max_features": "sqrt",
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 4,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 100,
+            "n_jobs": -1,
+            "oob_score": false,
+            "random_state": 42,
+            "verbose": 0,
+            "warm_start": false
+        }
+    },
+    "B - Random Forest": {
+        "grid_search_best_parameters": {
+            "classifier__class_weight": "balanced",
+            "classifier__max_depth": 5,
+            "classifier__min_samples_leaf": 4,
+            "classifier__n_estimators": 200
+        },
+        "grid_search_best_cv_f1": 0.7549257274145942,
+        "final_classifier_parameters": {
+            "bootstrap": true,
+            "ccp_alpha": 0.0,
+            "class_weight": "balanced",
+            "criterion": "gini",
+            "max_depth": 5,
+            "max_features": "sqrt",
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 4,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 200,
+            "n_jobs": -1,
+            "oob_score": false,
+            "random_state": 42,
+            "verbose": 0,
+            "warm_start": false
+        }
+    },
+    "C - Random Forest": {
+        "grid_search_best_parameters": {
+            "classifier__class_weight": "balanced",
+            "classifier__max_depth": null,
+            "classifier__min_samples_leaf": 2,
+            "classifier__n_estimators": 200
+        },
+        "grid_search_best_cv_f1": 0.8765459778821392,
+        "final_classifier_parameters": {
+            "bootstrap": true,
+            "ccp_alpha": 0.0,
+            "class_weight": "balanced",
+            "criterion": "gini",
+            "max_depth": null,
+            "max_features": "sqrt",
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 2,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 200,
+            "n_jobs": -1,
+            "oob_score": false,
+            "random_state": 42,
+            "verbose": 0,
+            "warm_start": false
+        }
+    },
+    "A - Neural Network": {
+        "grid_search_best_parameters": {
+            "classifier__alpha": 0.1,
+            "classifier__early_stopping": false,
+            "classifier__hidden_layer_sizes": [
+                32
+            ],
+            "classifier__solver": "lbfgs"
+        },
+        "grid_search_best_cv_f1": 0.4688179354520818,
+        "final_classifier_parameters": {
+            "activation": "relu",
+            "alpha": 0.1,
+            "batch_size": "auto",
+            "beta_1": 0.9,
+            "beta_2": 0.999,
+            "early_stopping": false,
+            "epsilon": 1e-08,
+            "hidden_layer_sizes": [
+                32
+            ],
+            "learning_rate": "constant",
+            "learning_rate_init": 0.001,
+            "max_fun": 50000,
+            "max_iter": 3000,
+            "momentum": 0.9,
+            "n_iter_no_change": 10,
+            "nesterovs_momentum": true,
+            "power_t": 0.5,
+            "random_state": 42,
+            "shuffle": true,
+            "solver": "lbfgs",
+            "tol": 0.0001,
+            "validation_fraction": 0.1,
+            "verbose": false,
+            "warm_start": false
+        }
+    },
+    "B - Neural Network": {
+        "grid_search_best_parameters": {
+            "classifier__alpha": 0.01,
+            "classifier__early_stopping": false,
+            "classifier__hidden_layer_sizes": [
+                32
+            ],
+            "classifier__learning_rate_init": 0.005,
+            "classifier__solver": "adam"
+        },
+        "grid_search_best_cv_f1": 0.7327163665181865,
+        "final_classifier_parameters": {
+            "activation": "relu",
+            "alpha": 0.01,
+            "batch_size": "auto",
+            "beta_1": 0.9,
+            "beta_2": 0.999,
+            "early_stopping": false,
+            "epsilon": 1e-08,
+            "hidden_layer_sizes": [
+                32
+            ],
+            "learning_rate": "constant",
+            "learning_rate_init": 0.005,
+            "max_fun": 15000,
+            "max_iter": 1000,
+            "momentum": 0.9,
+            "n_iter_no_change": 10,
+            "nesterovs_momentum": true,
+            "power_t": 0.5,
+            "random_state": 42,
+            "shuffle": true,
+            "solver": "adam",
+            "tol": 0.0001,
+            "validation_fraction": 0.1,
+            "verbose": false,
+            "warm_start": false
+        }
+    },
+    "C - Neural Network": {
+        "grid_search_best_parameters": {
+            "classifier__alpha": 0.001,
+            "classifier__early_stopping": false,
+            "classifier__hidden_layer_sizes": [
+                32
+            ],
+            "classifier__solver": "lbfgs"
+        },
+        "grid_search_best_cv_f1": 0.8616773848197556,
+        "final_classifier_parameters": {
+            "activation": "relu",
+            "alpha": 0.001,
+            "batch_size": "auto",
+            "beta_1": 0.9,
+            "beta_2": 0.999,
+            "early_stopping": false,
+            "epsilon": 1e-08,
+            "hidden_layer_sizes": [
+                32
+            ],
+            "learning_rate": "constant",
+            "learning_rate_init": 0.001,
+            "max_fun": 15000,
+            "max_iter": 1000,
+            "momentum": 0.9,
+            "n_iter_no_change": 10,
+            "nesterovs_momentum": true,
+            "power_t": 0.5,
+            "random_state": 42,
+            "shuffle": true,
+            "solver": "lbfgs",
+            "tol": 0.0001,
+            "validation_fraction": 0.1,
+            "verbose": false,
+            "warm_start": false
+        }
+    }
+}

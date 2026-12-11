@@ -1,0 +1,14 @@
+PASS: 9 result rows, all confusion-derived metrics, 207 grid candidates, 395 unique partition rows, 10 figures, 6 final configurations.
+Accuracy: 91.14%; Wilson 95% CI 82.82–95.64%
+Recall: 88.46%; Wilson 95% CI 71.02–96.00%
+Independent output validation: PASS
+Exact partition match: True
+A / Dummy Baseline: F1 difference +0.0000 percentage points
+A / Random Forest: F1 difference +0.0000 percentage points
+A / Neural Network: F1 difference -0.9412 percentage points
+B / Dummy Baseline: F1 difference +0.0000 percentage points
+B / Random Forest: F1 difference +0.0000 percentage points
+B / Neural Network: F1 difference +0.0000 percentage points
+C / Dummy Baseline: F1 difference +0.0000 percentage points
+C / Random Forest: F1 difference +0.0000 percentage points
+C / Neural Network: F1 difference +0.0000 percentage points
