@@ -95,4 +95,4 @@ The data comes from two Portuguese schools; generalization to other settings, in
 - Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. https://doi.org/10.2307/2276774
 - Additional references in the technical report.
 
-All results originate from the supplied Kaggle run. The educational dataset retains its original CC BY 4.0 license. See [AI_ASSISTANCE.md](AI_ASSISTANCE.md). No source-code license is granted by this package; the student may choose one if appropriate under university rules. The repository should be private with instructor access, because the assessment documents contain the student ID.
+All results originate from the supplied Kaggle run. The educational dataset retains its original CC BY 4.0 license. See [AI_ASSISTANCE.md](AI_ASSISTANCE.md). No source-code license is granted by this package; the student may choose one if appropriate under university rules. The owner has chosen public read access for academic assessment. Visitors can view or download the materials; no external collaborators have been granted write access.
