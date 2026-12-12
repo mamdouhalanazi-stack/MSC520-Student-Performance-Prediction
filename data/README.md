@@ -15,4 +15,4 @@ The mathematics CSV (`student-mat.csv`) has 395 rows and 33 original columns. Th
 4. For Kaggle, create/attach a private input dataset containing this file, and ensure there is exactly one match named student-mat.csv. The original run used the Kaggle dataset named Student Performance – Mathematics, path `/kaggle/input/datasets/mamdouhalanazi/student-performance-mathematics/student-mat.csv`.
 5. Run the notebook; confirm shape (395, 33), zero detected missing/duplicate rows, and 130 at-risk labels, before proceeding.
 
-Only aggregate results and row indices for reproducibility are included in results/. Do not upload new confidential student records or identifying details..>
+Only aggregate results and row indices for reproducibility are included in results/. Do not upload new confidential student records or identifying details.
