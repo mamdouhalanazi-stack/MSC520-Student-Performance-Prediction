@@ -18,7 +18,7 @@ Can supervised learning identify students at risk of failing mathematics, and ho
 - `requirements.txt`: exact package versions observed in Kaggle.
 - `report/MSC520_Technical_Report.pdf`: technical report.
 - `slides/MSC520_Presentation.pptx`: presentation.
-- `AI_ASSISTANCE.md`: disclosure and attribution.
+- [AI_ASSISTANCE.md](AI_ASSISTANCE.md): standalone generative AI assistance disclosure.
 - `.gitignore`: excludes local data, caches and regenerated outputs.
 
 ## Data and setup
@@ -95,4 +95,4 @@ The data comes from two Portuguese schools; generalization to other settings, in
 - Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. https://doi.org/10.2307/2276774
 - Additional references in the technical report.
 
-All results originate from the supplied Kaggle run. The educational dataset retains its original CC BY 4.0 license. See [AI_ASSISTANCE.md](AI_ASSISTANCE.md). No source-code license is granted by this package; the student may choose one if appropriate under university rules. The owner has chosen public read access for academic assessment. Visitors can view or download the materials; no external collaborators have been granted write access.
+All results originate from the supplied Kaggle run. The educational dataset retains its original CC BY 4.0 license. No source-code license is granted by this package; the student may choose one if appropriate under university rules. The owner has chosen public read access for academic assessment. Visitors can view or download the materials; no external collaborators have been granted write access.

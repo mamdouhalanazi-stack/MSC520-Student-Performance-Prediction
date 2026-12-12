@@ -1,8 +1,8 @@
 # Final submission checklist
-The repository package includes a report of 13 pages (11 main-text pages excluding the cover and references), a 10-slide presentation, the unchanged executed notebook, a configurable-path notebook, 10 original result figures, 14 references (including two course lecture citations), supplementary confidence intervals and validation scripts, nine held-out test result rows, 207 grid-search candidates, dataset access and license instructions, dependencies, and AI-assistance disclosure.
+The repository package includes a report of 13 pages (11 main-text pages excluding the cover and references), a 10-slide presentation, the unchanged executed notebook, a configurable-path notebook, 10 original result figures, 14 references (including two course lecture citations), supplementary confidence intervals and validation scripts, nine held-out test result rows, 207 grid-search candidates, dataset access and license instructions, and dependencies.
 
 Before submitting:
-- Review the report, notebook, slides and AI-assistance statement personally.
+- Review all submission materials personally, including the separate declaration.
 - Run `python validation/validate_results.py` to audit numerical consistency.
 - The owner has made the individual GitHub repository public for instructor read access. The extracted project files are uploaded; no external collaborators have write access.
 - Verify that README renders and all folders/files are visible.
